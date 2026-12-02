@@ -1,10 +1,45 @@
 {
-  "updatedAt": "2026-11-26T21:59:33.417Z",
+  "updatedAt": "2026-12-02T09:22:50.259Z",
   "lastScannedIds": {
-    "1156474286303891486": "1574350972485107859",
-    "1096355083823890452": "1575561977475108975"
+    "1156474286303891486": "1577326760511541370",
+    "1096355083823890452": "1577365272078192741"
   },
   "posts": [
+    {
+      "id": "1577365272078192741",
+      "text": "Bro was biting the pillow and prying my hand when i tried to stop him",
+      "date": "2026-12-01T16:46:26.893000+00:00",
+      "channelId": "1096355083823890452",
+      "url": "https://discord.com/channels/731881028573986874/1096355083823890452/1577365272078192741",
+      "images": [],
+      "videos": [
+        {
+          "src": "media/1577365272078192741-1577365271503577189.mp4",
+          "thumbnailSrc": "media/thumbnails/1577365272078192741-1577365271503577189.webp",
+          "width": 720,
+          "height": 1280,
+          "contentType": "video/mp4",
+          "fallbackUrl": "https://cdn.discordapp.com/attachments/1096355083823890452/1577365271503577189/20261201_103132.mp4?ex=6b10f422&is=6b0fa2a2&hm=86ca1945bc985733557d77455cfca5521c45674b06d2e14dae52680c814fb9c0&"
+        }
+      ]
+    },
+    {
+      "id": "1577326758800392367",
+      "text": "Forwarded Post",
+      "date": "2026-12-01T14:13:24.612000+00:00",
+      "channelId": "1156474286303891486",
+      "url": "https://discord.com/channels/731881028573986874/1131897266832162857/1577326077674655815",
+      "images": [
+        {
+          "src": "media/1577326758800392367-1577326758527635597.jpg",
+          "thumbnailSrc": "media/thumbnails/1577326758800392367-1577326758527635597.webp",
+          "width": 3000,
+          "height": 4000,
+          "fallbackUrl": "https://cdn.discordapp.com/attachments/1156474286303891486/1577326758527635597/20261201_151027.jpg?ex=6b10d044&is=6b0f7ec4&hm=57ccd73336258461e6fe133489450b91e25c5e3ce9824034afc53e1b877731f4&"
+        }
+      ],
+      "videos": []
+    },
     {
       "id": "1575561977475108975",
       "text": "Forwarded Post",
