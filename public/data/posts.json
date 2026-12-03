@@ -1,10 +1,27 @@
 {
-  "updatedAt": "2026-12-02T09:22:50.259Z",
+  "updatedAt": "2026-12-03T11:55:22.449Z",
   "lastScannedIds": {
     "1156474286303891486": "1577326760511541370",
-    "1096355083823890452": "1577365272078192741"
+    "1096355083823890452": "1577646005849952256"
   },
   "posts": [
+    {
+      "id": "1577646005849952256",
+      "text": "Forwarded Post",
+      "date": "2026-12-02T11:21:59.040000+00:00",
+      "channelId": "1096355083823890452",
+      "url": "https://discord.com/channels/731881028573986874/1131897266832162857/1577645949369589781",
+      "images": [
+        {
+          "src": "media/1577646005849952256-1577646005510217799.jpg",
+          "thumbnailSrc": "media/thumbnails/1577646005849952256-1577646005510217799.webp",
+          "width": 3000,
+          "height": 4000,
+          "fallbackUrl": "https://cdn.discordapp.com/attachments/1096355083823890452/1577646005510217799/20261202_122121.jpg?ex=6b12a256&is=6b1150d6&hm=bef65f408153f719c8d81281732b9a8ee48013e313abb261f199b0b7139df04d&"
+        }
+      ],
+      "videos": []
+    },
     {
       "id": "1577365272078192741",
       "text": "Bro was biting the pillow and prying my hand when i tried to stop him",
